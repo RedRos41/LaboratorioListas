@@ -1,6 +1,6 @@
-# Laboratorio - Listas Enlazadas (A3)
+# Laboratorio - Listas Enlazadas
 
-Actividad A3 del curso de Estructura de Datos, donde se implementan 4 escenarios distintos
+Actividad donde se implementan 4 escenarios distintos
 usando listas enlazadas propias, sin utilizar el API de colecciones de Java.
 
 ## Integrantes
@@ -8,9 +8,6 @@ usando listas enlazadas propias, sin utilizar el API de colecciones de Java.
 - Derek Rodriguez - 1125999432
 - Sara Vergara - 1095550795
 - Brahian Toro - 1000065604
-
-Universidad del Quindio, Facultad de Ingenieria, Programa de Ingenieria de Sistemas y Computacion.
-Estructura de Datos - 2026-1. Profesor: Robinson Arias Munoz.
 
 ## Escenarios implementados
 
@@ -48,8 +45,3 @@ java -cp out scenario3_music.Main
 javac -encoding UTF-8 -d out src/scenario4_game/*.java
 java -cp out scenario4_game.Main
 ```
-
-## Restriccion
-
-No se utiliza ninguna clase del API de colecciones de Java (ArrayList, LinkedList, Queue, etc.).
-Todas las estructuras de datos estan implementadas desde cero con nodos y referencias.
